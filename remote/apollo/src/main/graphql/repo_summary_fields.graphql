@@ -1,0 +1,10 @@
+fragment RepoSummaryFields on Repository {
+    id
+    name
+    owner { login avatarUrl }
+    description
+    stargazerCount
+    forkCount
+    primaryLanguage { name color }
+    updatedAt
+}

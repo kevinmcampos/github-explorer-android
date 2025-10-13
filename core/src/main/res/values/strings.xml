@@ -1,0 +1,50 @@
+<resources>
+    <string name="app_name">Github Repositories</string>
+
+    <string name="repo_owner_avatar_content_description">%s avatar</string>
+    <string name="repo_no_language">No language</string>
+
+    <string name="no_internet_connection_title">It looks like you’re offline</string>
+    <string name="no_internet_connection_subtitle">Please check your connection and try again..</string>
+    <string name="no_internet_connection_retry">Retry</string>
+
+    <string name="rate_limited_title">Rate limit exceeded</string>
+    <string name="rate_limited_message">You\'ve hit GitHub’s API rate limit. Please try again later.</string>
+
+    <string name="loading">Loading…</string>
+    <string name="back_button_content_description">Back</string>
+
+    <string name="sort_and_filter_content_description">Sort &amp; Filter</string>
+
+    <string name="dialog_sort_by_stars_content_description">Sort by stars</string>
+    <string name="dialog_sort_by_last_updated_content_description">Sort by last updated</string>
+    <string name="dialog_sort_by_forks_content_description">Sort by forks</string>
+
+    <string name="dialog_title"><![CDATA[Sort & Filter]]></string>
+    <string name="dialog_section_sort_by">Sort by</string>
+    <string name="dialog_reset_button">Reset</string>
+    <string name="dialog_apply_button">Apply</string>
+    <string name="dialog_close_content_description">Close</string>
+
+    <string name="repo_details_overview">Overview</string>
+    <string name="repo_details_stars">Stars</string>
+    <string name="repo_details_forks">Forks</string>
+    <string name="repo_details_issues">Issues</string>
+    <string name="repo_details_open_on_github">Open on GitHub</string>
+    <string name="repo_details_contributors">Contributors</string>
+    <string name="repo_details_recent_commits">Recent Commits</string>
+
+    <string name="time_just_now">Updated just now</string>
+    <string name="time_minutes_ago">Updated %smin ago</string>
+    <string name="time_hours_ago">Updated %sh ago</string>
+    <string name="time_days_ago">Updated %sd ago</string>
+    <string name="time_months_ago">Updated %smo ago</string>
+    <string name="time_years_ago">Updated %sy ago</string>
+
+    <string name="count_millions">%.1fM</string>
+    <string name="count_thousands">%.1fk</string>
+
+    <string name="loading_more">Loading more…</string>
+    <string name="loading_more_failed">Failed to load more</string>
+    <string name="loading_more_retry">Retry</string>
+</resources>

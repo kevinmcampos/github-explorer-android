@@ -1,0 +1,11 @@
+query Repos($q: String!, $first: Int = 20, $after: String = null) {
+    search(type: REPOSITORY, query: $q, first: $first, after: $after) {
+        pageInfo { hasNextPage endCursor }
+        nodes {
+            ... on Repository {
+                ...RepoSummaryFields
+            }
+        }
+    }
+    rateLimit { cost remaining resetAt }
+}

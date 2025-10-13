@@ -1,0 +1,41 @@
+query RepoDetail(
+    $id: ID!
+    $contributorsPageSize: Int = 10
+) {
+    node(id: $id) {
+        ... on Repository {
+            ...RepoSummaryFields
+            url
+            issues(states: OPEN) {
+                totalCount
+            }
+            defaultBranchRef {
+                target {
+                    ... on Commit {
+                        history(first: 5) {
+                            nodes {
+                                committedDate
+                                messageHeadline
+                                url
+                                author {
+                                    user {
+                                        login
+                                        avatarUrl
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+            mentionableUsers(first: $contributorsPageSize) {
+                totalCount
+                nodes {
+                    login
+                    avatarUrl
+                }
+            }
+        }
+    }
+    rateLimit { cost remaining resetAt }
+}
