@@ -43,6 +43,10 @@ android {
     }
 
     buildFeatures.buildConfig = true
+
+    testOptions {
+        unitTests.isReturnDefaultValues = true
+    }
 }
 
 kotlin {
@@ -78,6 +82,8 @@ dependencies {
     implementation(libs.apollo.adapters)
 
     testImplementation(libs.junit)
+    testImplementation(libs.apollo.testing.support)
+    testImplementation(libs.kotlinx.coroutines.test)
     androidTestImplementation(libs.androidx.junit)
     androidTestImplementation(libs.androidx.espresso.core)
 }
