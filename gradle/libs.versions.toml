@@ -23,6 +23,7 @@ mockk = "1.14.6"
 turbine = "1.2.1"
 coroutinesTest = "1.8.1"
 robolectric = "4.16.1"
+paparazzi = "2.0.0-alpha05"
 
 [libraries]
 # Core
@@ -90,3 +91,4 @@ kotlin-compose = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "ko
 ksp = { id = "com.google.devtools.ksp", version.ref = "ksp" }
 androidx-room = { id = "androidx.room", version.ref = "room" }
 apollo = { id = "com.apollographql.apollo", version.ref = "apollo" }
+paparazzi = { id = "app.cash.paparazzi", version.ref = "paparazzi" }
