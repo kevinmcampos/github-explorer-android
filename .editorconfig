@@ -1,0 +1,9 @@
+root = true
+
+[*.{kt,kts}]
+ktlint_code_style = ktlint_official
+# @Composable functions are PascalCase by Compose convention, which the
+# standard function-naming rule flags; disable it rather than fight the framework.
+ktlint_standard_function-naming = disabled
+# Extension-only files use a leading "+" (e.g. +Repo.kt) that the filename rule rejects.
+ktlint_standard_filename = disabled
