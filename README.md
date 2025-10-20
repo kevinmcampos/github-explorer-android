@@ -1,4 +1,11 @@
 
+[![CI](https://github.com/kevinmcampos/github-explorer-android/actions/workflows/ci.yml/badge.svg)](https://github.com/kevinmcampos/github-explorer-android/actions/workflows/ci.yml)
+![API](https://img.shields.io/badge/API-26%2B-3DDC84?logo=android&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-2.2.20-blue?logo=kotlin)
+![Compose](https://img.shields.io/badge/Compose-Material3-4285F4?logo=jetpackcompose&logoColor=white)
+![Apollo](https://img.shields.io/badge/Apollo-GraphQL-311C87?logo=apollographql&logoColor=white)
+![ktlint](https://img.shields.io/badge/code%20style-ktlint-C71A36)
+
 # GitHub Explorer 🔎
 
 A modern Android app built with **Jetpack Compose**, **Apollo GraphQL**, **Room**, and **Koin**,
@@ -58,6 +65,8 @@ GITHUB_TOKEN=ghp_your_generated_token_here
 - Persistence using **Room** library
 - Images loading using **Coil** (memory + disk cache)
 - **MVVM** + **Clean Architecture** for separation of concerns
+- Testing with **JUnit**, **MockK**, **Turbine** (Flow), **Robolectric** (Room), and **Paparazzi** (Compose snapshots)
+- Code style enforced with **ktlint** (`ktlint_official`), run in CI via **GitHub Actions**
 - Build System using **Gradle Kotlin DSL** and **Version Catalogs**
 
 ## Project Structure
