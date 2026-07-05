@@ -5,6 +5,7 @@ import coil.ImageLoader
 import coil.ImageLoaderFactory
 import coil.disk.DiskCache
 import coil.memory.MemoryCache
+import dev.kevincampos.githubexplorer.app.di.appModule
 import dev.kevincampos.githubexplorer.core.di.coreModule
 import dev.kevincampos.githubexplorer.data.di.dataModule
 import dev.kevincampos.githubexplorer.localroom.di.databaseModule
@@ -20,6 +21,7 @@ class MainApplication : Application(), ImageLoaderFactory {
         startKoin {
             androidContext(this@MainApplication)
             modules(
+                appModule,
                 coreModule,
                 featureReposModule,
                 featureRepoDetailModule,
